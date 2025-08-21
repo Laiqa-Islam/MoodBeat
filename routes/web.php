@@ -50,8 +50,8 @@ Route::get('/api/user-tracks', [VocalController::class, 'getUserTracks'])->middl
 // frontend
 // Default landing page (optional)
 Route::get('/', function () {
-    return view('welcome');
-})->name('welcome');
+    return view('user.index');
+})->name('user.index');
 
 // Home Page (user/index.blade.php)
 Route::get('/index', function () {
